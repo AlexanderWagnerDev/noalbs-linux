@@ -1,6 +1,9 @@
 # noalbs-linux
 
-Pre-compiled static Linux binaries for [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) (nginx-obs-automatic-low-bitrate-switching) - Automatic bitrate switching for OBS and nginx-RTMP streams.
+Pre-compiled static Linux binaries for
+[NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching)
+(nginx-obs-automatic-low-bitrate-switching) - Automatic bitrate switching for OBS and nginx-RTMP
+streams.
 
 ## Features
 
@@ -40,7 +43,9 @@ chmod +x noalbs
 
 ### Configuration
 
-Edit `config.json` according to your setup. See [NOALBS documentation](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) for configuration options.
+Edit `config.json` according to your setup. See
+[NOALBS documentation](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) for
+configuration options.
 
 ## Building from Source
 
@@ -65,11 +70,14 @@ MIT License - see [LICENSE](LICENSE)
 
 ---
 
-# noalbs-linux (Deutsch)
+## noalbs-linux (Deutsch)
 
-Vorkompilierte statische Linux-Binaries für [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) (nginx-obs-automatic-low-bitrate-switching) - Automatische Bitrate-Umschaltung für OBS und nginx-RTMP-Streams.
+Vorkompilierte statische Linux-Binaries für
+[NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching)
+(nginx-obs-automatic-low-bitrate-switching) - Automatische Bitrate-Umschaltung für OBS und
+nginx-RTMP-Streams.
 
-## Features
+### Features
 
 - Statische Binaries für verschiedene Linux-Architekturen
 - Keine Abhängigkeiten erforderlich
@@ -77,7 +85,7 @@ Vorkompilierte statische Linux-Binaries für [NOALBS](https://github.com/NOALBS/
 - Automatisierte Builds über GitHub Actions
 - Unterstützt x86_64, i386, ARM64, ARMv7, ARMv6, RISC-V, PowerPC und s390x
 
-## Unterstützte Architekturen
+### Unterstützte Architekturen
 
 - **x86_64** (amd64) - Standard 64-Bit Intel/AMD
 - **i386** - 32-Bit Intel/AMD
@@ -88,9 +96,9 @@ Vorkompilierte statische Linux-Binaries für [NOALBS](https://github.com/NOALBS/
 - **PowerPC** (ppc64le) - IBM POWER-Systeme
 - **s390x** - IBM Z-Mainframes
 
-## Installation
+### Installation
 
-### Neueste Version herunterladen
+#### Neueste Version herunterladen
 
 1. Gehe zu [Releases](https://github.com/AlexanderWagnerDev/noalbs-linux/releases)
 2. Lade die passende `.tar.gz` für deine Architektur herunter
@@ -105,11 +113,13 @@ chmod +x noalbs
 ./noalbs
 ```
 
-### Konfiguration
+#### Konfiguration
 
-Bearbeite die `config.json` entsprechend deinem Setup. Siehe [NOALBS-Dokumentation](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) für Konfigurationsoptionen.
+Bearbeite die `config.json` entsprechend deinem Setup. Siehe
+[NOALBS-Dokumentation](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) für
+Konfigurationsoptionen.
 
-## Selbst bauen
+### Selbst bauen
 
 Das Repository verwendet Docker mit QEMU für Cross-Platform-Builds:
 
@@ -121,11 +131,11 @@ git push origin v2.16.1
 # Oder manuell über workflow_dispatch
 ```
 
-## Lizenz
+### Lizenz
 
 MIT License - siehe [LICENSE](LICENSE)
 
-## Links
+### Links
 
 - [NOALBS Upstream-Projekt](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching)
 - [Release-Downloads](https://github.com/AlexanderWagnerDev/noalbs-linux/releases)
