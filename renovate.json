@@ -53,6 +53,20 @@
       "datasourceTemplate": "github-tags",
       "depNameTemplate": "NOALBS/nginx-obs-automatic-low-bitrate-switching",
       "versioningTemplate": "semver-coerced"
+    },
+    {
+      "customType": "regex",
+      "description": "Pinned rumdl binary version in the Markdown workflow",
+      "managerFilePatterns": [
+        "/^\\.github\\/workflows\\/format-markdown\\.yml$/"
+      ],
+      "matchStrings": [
+        "version:\\s*\"(?<currentValue>[^\"]+)\"\\s*# renovate: rumdl"
+      ],
+      "datasourceTemplate": "github-releases",
+      "depNameTemplate": "rvben/rumdl",
+      "extractVersionTemplate": "^v(?<version>.+)$",
+      "versioningTemplate": "semver"
     }
   ],
   "packageRules": [
@@ -92,6 +106,14 @@
     {
       "description": "Prerelease versions: no automerge",
       "matchCurrentVersion": "/(^|[-.+])(alpha|beta|rc|pre|preview|dev|snapshot|nightly)\\d*([-.+]|$)/",
+      "automerge": false
+    },
+    {
+      "description": "Keep the rumdl installer action and native binary version together",
+      "matchPackageNames": [
+        "rvben/rumdl"
+      ],
+      "groupName": "rumdl",
       "automerge": false
     }
   ]
